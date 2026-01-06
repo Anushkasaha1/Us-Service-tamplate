@@ -1,0 +1,8 @@
+{
+  "name": "Servicly AI - Multi-Service Solutions",
+  "description": "A premium, AI-powered platform for home and commercial services, featuring automated lead handling and business automation tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
